@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="WinUnicodeStreambuf">
+    <Position X="10.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAgAAAAAAAAACCgAAAEAAAAAAAAA=</HashCode>
+      <FileName>main.cpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Book">
+    <Position X="6.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAIkQAACBMBAEAgBAIghAAAAIAAAEgChAAQAYAA=</HashCode>
+      <FileName>Book.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GradeBook">
+    <Position X="4.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAQAAklKABSgAAAEAAAIAYgAgCAAAAAAQAgAAAAAAA=</HashCode>
+      <FileName>GradeBook.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SemesterBook">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <NestedTypes>
+      <Class Name="SemesterBook::Iterator" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>SemesterBook.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="SemesterBook::ConstIterator" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>SemesterBook.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AACEAAACAAAEAADEAIAAAAAyAAEAAAAAAAARAiAGCAA=</HashCode>
+      <FileName>SemesterBook.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
